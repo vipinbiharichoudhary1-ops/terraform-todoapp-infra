@@ -1,0 +1,22 @@
+name: ye mera pahala repo hai
+on: 
+  push
+
+on: workflow_dispatch  
+
+jobs: 
+  terraform_Code:
+    name: terraform_firstCode
+    runs-on: dhondhumaharaj
+
+
+
+
+  
+
+
+
+
+
+
+  
